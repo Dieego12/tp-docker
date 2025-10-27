@@ -1,0 +1,9 @@
+.vscode/
+.docker/
+DockerDesktopData/
+AppData/
+*.log
+*.tmp
+*.cache
+Thumbs.db
+Desktop.ini
