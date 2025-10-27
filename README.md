@@ -1,11 +1,5 @@
 # TP Integrador de Docker – Mini aplicación HTML con Nginx
 
-# Objetivo del TP
-- Reforzar el manejo de Git y repositorios remotos.
-- Comprender el ciclo de vida de un contenedor Docker.
-- Integrar una aplicación simple dentro de un entorno contenerizado reproducible.
-- Documentar el proceso técnico y los comandos empleados.
-
 # Descripción
 Este proyecto es una **página HTML estática** servida por **Nginx** dentro de un contenedor Docker.
 Se utiliza una **imagen base oficial** de Docker Hub (`nginx:alpine`) y se construye una **imagen personalizada**
